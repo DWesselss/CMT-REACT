@@ -9,9 +9,9 @@ function Book(props) {
 
   return (
     <article className="book">
-      <img src={props.image} alt={props.title} />
       <h2>{props.title}</h2>
       <h3>Auteur: {props.author}</h3>
+      <img src={props.image} alt={props.title} />
       <button type="button" onClick={verhoogTeller}>
         Keer gelezen: {aantalKeerGelezen}
       </button>

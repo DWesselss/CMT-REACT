@@ -4,71 +4,112 @@
 }
 
 .header {
-  background-color: #222;
-  color: white;
-  padding: 16px;
+  background-color: #22262c;
+  padding: 48px 4.5%;
 }
 
 .header ul {
   display: flex;
-  justify-content: center;
+  justify-content: flex-end;
   flex-wrap: wrap;
-  gap: 32px;
+  gap: 64px;
   list-style: none;
   margin: 0;
   padding: 0;
 }
 
+.header a {
+  color: white;
+  font-size: 24px;
+  text-decoration: none;
+}
+
+.header a:hover,
+.header a:focus-visible {
+  text-decoration: underline;
+}
+
 main {
-  padding: 40px 0;
+  padding: 48px 0;
   text-align: center;
 }
 
 h1 {
-  margin: 0 0 32px;
+  font-size: 56px;
+  line-height: 1.15;
+  margin: 0 0 28px;
 }
 
 .book-list {
-  display: flex;
-  justify-content: center;
-  flex-wrap: wrap;
-  gap: 24px;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 36px;
+  margin-top: 32px;
 }
 
 .book {
-  width: 260px;
-  max-width: 100%;
-  padding: 20px;
-  background-color: white;
-  border: 1px solid #ddd;
-  border-radius: 8px;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  padding: 32px 16px;
+  background-color: #f7f7f7;
+  border: 1px solid #eee;
+  border-radius: 12px;
+  box-shadow: 0 2px 3px #0003;
 }
 
 .book img {
   width: 100%;
-  height: 280px;
+  height: 240px;
   object-fit: contain;
 }
 
 .book h2 {
-  font-size: 20px;
-  margin: 16px 0 8px;
+  font-size: 28px;
+  margin: 0 0 12px;
 }
 
 .book h3 {
-  font-size: 16px;
-  font-weight: normal;
-  color: #555;
-  margin: 0;
+  font-size: 21px;
+  margin: 0 0 20px;
 }
 
 .book button {
-  margin-top: 16px;
+  margin-top: 20px;
   padding: 8px 16px;
-  border: 1px solid #222;
+  border: 1px solid #22262c;
   border-radius: 4px;
-  background-color: #222;
+  background-color: #22262c;
   color: white;
   font: inherit;
   cursor: pointer;
+}
+
+@media (max-width: 900px) {
+  .book-list {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 600px) {
+  .header {
+    padding: 24px 12px;
+  }
+
+  .header ul {
+    justify-content: center;
+    gap: 24px;
+  }
+
+  .header a {
+    font-size: 20px;
+  }
+
+  h1 {
+    font-size: 40px;
+  }
+
+  .book-list {
+    grid-template-columns: 1fr;
+  }
 }
