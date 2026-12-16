@@ -2,6 +2,8 @@ const animals = [
   {
     id: 1,
     name: 'Stokstaartje',
+    species: 'Mangoestachtige',
+    details: 'Ze graven ondergrondse holen en houden om de beurt de wacht om de groep te beschermen.',
     habitat: 'Zuid-Afrika',
     imageUrl: '/images/stokstaartje.jpg',
     diet: 'insectivoor',
@@ -10,6 +12,8 @@ const animals = [
   {
     id: 2,
     name: 'Olifant',
+    species: 'Olifantachtige',
+    details: 'Met hun slurf pakken ze voedsel op, drinken ze water en communiceren ze met andere olifanten.',
     habitat: 'Savanne, Bossen',
     imageUrl: '/images/olifant.jpg',
     diet: 'herbivoor',
@@ -18,6 +22,8 @@ const animals = [
   {
     id: 3,
     name: 'Giraffe',
+    species: 'Giraffeachtige',
+    details: 'Elke giraffe heeft een uniek vlekkenpatroon. Met hun lange tong plukken ze bladeren van takken.',
     habitat: 'Savanne',
     imageUrl: '/images/giraffe.jpg',
     diet: 'herbivoor',
@@ -26,6 +32,8 @@ const animals = [
   {
     id: 4,
     name: 'Tijger',
+    species: 'Katachtige',
+    details: 'Elke tijger heeft een uniek strepenpatroon. Tijgers leven meestal alleen.',
     habitat: 'Bos',
     imageUrl: '/images/tijger.jpg',
     diet: 'carnivoor',
@@ -34,6 +42,8 @@ const animals = [
   {
     id: 5,
     name: 'Panda',
+    species: 'Beerachtige',
+    details: 'Panda’s besteden een groot deel van hun dag aan het eten van bamboe.',
     habitat: 'Bamboebossen',
     imageUrl: '/images/panda.png',
     diet: 'herbivoor',
@@ -42,6 +52,8 @@ const animals = [
   {
     id: 6,
     name: 'Leeuw',
+    species: 'Katachtige',
+    details: 'Leeuwen leven in groepen, die troepen worden genoemd. Ze rusten veel en jagen vaak samen.',
     habitat: 'Savanne',
     imageUrl: '/images/leeuw.jpg', 
     diet: 'carnivoor',
@@ -50,26 +62,32 @@ const animals = [
   {
     id: 7,
     name: 'Kangoeroe',
+    species: 'Buideldier',
+    details: 'Jonge kangoeroes groeien verder op in de buidel van hun moeder.',
     habitat: 'Australische Bossen',
     imageUrl: '/images/kangoeroe.jpg',
     diet: 'herbivoor',
-    description: 'Kangoeroes zijn iconische Australiërs en staan bekend om hun krachtige achterpoten en zak.',
+    description: 'Kangoeroes zijn iconische Australiërs en staan bekend om hun krachtige achterpoten en buidel.',
   },
   {
     id: 8,
     name: 'Wolf',
+    species: 'Hondachtige',
+    details: 'Wolven gebruiken gehuil en lichaamstaal om onderling te communiceren.',
     habitat: 'Bossen',
     imageUrl: '/images/wolf.webp',
-    diet: 'carnivore',
+    diet: 'carnivoor',
     description: 'Wolven zijn sociale jagers die in roedels leven en communiceren met een scala aan vocalisaties.',
   },
   {
     id: 9,
     name: 'Eland',
+    species: 'Hertachtige',
+    details: 'Mannelijke elanden dragen een groot gewei. Ze kunnen goed zwemmen en eten onder andere bladeren en waterplanten.',
     habitat: 'Bos en Toendra',
     imageUrl: '/images/eland.jpg',
     diet: 'herbivoor',
-    description: 'Elanden zijn de grootste herten, met grote, brede schoffels en zijn bekend om hun rustieke, majestueuze uitstraling.',
+    description: 'Elanden zijn de grootste herten, met grote, brede geweien en zijn bekend om hun rustieke, majestueuze uitstraling.',
   },
 ];
 

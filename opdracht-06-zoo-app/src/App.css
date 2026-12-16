@@ -1,42 +1,89 @@
-#root {
-  max-width: 1280px;
-  margin: 0 auto;
-  padding: 2rem;
+.home {
+  width: min(1200px, 92%);
+  margin: 32px auto 48px;
+}
+
+h1 {
+  text-align: center;
+  font-size: 2.5rem;
+  margin: 0 0 24px;
+  color: #274c36;
+}
+
+.animal-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 290px), 1fr));
+  gap: 20px;
+}
+
+.animal-card {
+  display: block;
+  width: 100%;
+  padding: 12px;
+  background: #fffdf6;
+  border: 1px solid #cad4bb;
+  border-radius: 9px;
+  box-shadow: 0 3px 8px #243a2520;
+  text-align: left;
+}
+
+.animal-card:hover {
+  border-color: #477b4c;
+  box-shadow: 0 5px 12px #243a2530;
+}
+
+.animal-card img {
+  width: 100%;
+  height: 190px;
+  display: block;
+  object-fit: cover;
+  border-radius: 5px;
+}
+
+.card-content {
+  padding: 0 4px;
+}
+
+.card-content h2 {
+  margin: 12px 0 4px;
+  font-size: 1.25rem;
+}
+
+.card-content p {
+  margin: 0 0 8px;
+}
+
+.detail-card {
+  width: min(92%, 720px);
+  margin: 32px auto;
+  padding: 24px;
+  background: #fffdf6;
+  border: 1px solid #cad4bb;
+  border-radius: 9px;
+  box-shadow: 0 3px 8px #243a2520;
   text-align: center;
 }
 
-.logo {
-  height: 6em;
-  padding: 1.5em;
-  will-change: filter;
-  transition: filter 300ms;
-}
-.logo:hover {
-  filter: drop-shadow(0 0 2em #646cffaa);
-}
-.logo.react:hover {
-  filter: drop-shadow(0 0 2em #61dafbaa);
+.detail-card img {
+  width: 100%;
+  max-height: 450px;
+  object-fit: cover;
+  border-radius: 5px;
 }
 
-@keyframes logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.detail-card h1 {
+  margin: 16px 0;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  a:nth-of-type(2) .logo {
-    animation: logo-spin infinite 20s linear;
-  }
+.back-button {
+  background: #365b3c;
+  color: white;
+  border: 0;
+  border-radius: 5px;
+  padding: 10px 24px;
+  margin-top: 12px;
 }
 
-.card {
-  padding: 2em;
-}
-
-.read-the-docs {
-  color: #888;
+.back-button:hover {
+  background: #25432b;
 }
